@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VERALINA - Proyecto Final de Innovación Cosmética • CBTis 8</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        salvia: {
+                            50: '#f4f7f5',
+                            100: '#e5ebe6',
+                            200: '#cbdad0',
+                            300: '#a3bfb0',
+                            600: '#3c5a4b',
+                            700: '#1e4d3a',
+                            800: '#153629',
+                        },
+                        oro: '#c5a059',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-shadow {
+            box-shadow: 0 10px 30px -10px rgba(30, 77, 58, 0.1);
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-salvia-50 text-gray-800 font-sans leading-relaxed">
+
+    <!-- Header / Banner de Defensa de Proyecto Escolar -->
+    <header class="bg-gradient-to-r from-salvia-800 to-salvia-700 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 py-12 md:py-20 relative z-10 flex flex-col md:flex-row items-center justify-between gap-10">
+            <div class="md:w-2/3">
+                <span class="inline-block bg-oro/20 border border-oro/30 text-oro font-semibold tracking-widest text-xs px-3 py-1 rounded-full uppercase mb-4">
+                    <i class="fa-solid fa-graduation-cap"></i> CBTis 8 • Proyecto Escolar de Último Año • Equipo 8
+                </span>
+                <h1 class="text-4xl md:text-6xl font-serif font-bold tracking-tight mb-4">
+                    VERALINA
+                </h1>
+                <p class="text-xl md:text-2xl font-light text-salvia-100 italic mb-6">
+                    Mascarilla capilar restauradora de base botánica con sistema coloidal O/W optimizado para cabellos químicamente procesados.
+                </p>
+                
+                <!-- Datos Generales de la Escuela -->
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t border-white/20 pt-6 text-sm text-salvia-200">
+                    <div>
+                        <span class="font-bold text-white block"><i class="fa-solid fa-calendar-days"></i> Periodo de Ejecución</span>
+                        <span>3 de Feb - 3 de Jun de 2026</span>
+                    </div>
+                    <div>
+                        <span class="font-bold text-white block"><i class="fa-solid fa-location-dot"></i> Ubicación del Proyecto</span>
+                        <span>CBTis No. 8 • Pachuca, Hidalgo</span>
+                    </div>
+                    <div class="col-span-2 md:col-span-1">
+                        <span class="font-bold text-white block"><i class="fa-solid fa-users"></i> Equipo Técnico (Equipo 8)</span>
+                        <span class="text-xs tracking-wider">DANIELA • MARLEM • CATERINE • SHADAI • EDWIN</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tarjeta de Presentación del Prototipo -->
+            <div class="bg-white text-gray-800 p-6 rounded-3xl shadow-2xl max-w-sm border border-salvia-100 relative custom-shadow w-full">
+                <div class="absolute top-4 right-4 bg-salvia-700 text-oro text-[10px] font-bold px-3 py-1 rounded-full uppercase">
+                    Muestra A-1
+                </div>
+                <!-- Simulación Física del Envase -->
+                <div class="w-full h-44 bg-gradient-to-b from-amber-900 to-amber-950 rounded-2xl flex flex-col items-center justify-center text-white p-4 mb-4 shadow-inner relative">
+                    <div class="border border-oro/30 p-3 rounded-xl text-center w-full bg-black/30">
+                        <span class="text-sm uppercase tracking-widest text-oro font-bold">VERALINA</span>
+                        <div class="text-[9px] text-gray-300">Mascarilla Capilar Orgánica</div>
+                        <div class="text-[10px] text-oro mt-1">Sábila, Linaza & Coco</div>
+                    </div>
+                    <div class="absolute bottom-2 text-[9px] text-amber-200/50 font-mono">[Imagen del envase ámbar oficial de VERALINA]</div>
+                </div>
+                <h3 class="font-serif text-lg font-bold text-salvia-700">VERALINA Hidro-Nutritiva</h3>
+                <p class="text-xs text-gray-500 mt-1">Tratamiento reparador de cutícula capilar ácida (pH 4.5).</p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex justify-between items-center text-xs">
+                    <div>
+                        <span class="text-gray-400 block uppercase font-semibold">Costo Unitario</span>
+                        <span class="text-base font-bold text-salvia-700">$60.00 MXN</span>
+                    </div>
+                    <div>
+                        <span class="text-gray-400 block uppercase font-semibold">Precio Venta Sugerido</span>
+                        <span class="text-base font-bold text-oro">$120.00 MXN</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Barra de Navegación de Secciones -->
+    <nav class="bg-white border-b border-salvia-100 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 flex overflow-x-auto py-3 gap-6 text-sm font-medium whitespace-nowrap">
+            <a href="#introduccion" class="text-gray-500 hover:text-salvia-700 border-b-2 border-transparent hover:border-salvia-700 pb-1 flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-graduation-cap"></i> Protocolo & Introducción
+            </a>
+            <a href="#problematica" class="text-gray-500 hover:text-salvia-700 border-b-2 border-transparent hover:border-salvia-700 pb-1 flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-microscope"></i> Ciencia del Cabello
+            </a>
+            <a href="#formula" class="text-gray-500 hover:text-salvia-700 border-b-2 border-transparent hover:border-salvia-700 pb-1 flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-leaf"></i> Formulación & Extracción
+            </a>
+            <a href="#diagnostico" class="text-gray-500 hover:text-salvia-700 border-b-2 border-transparent hover:border-salvia-700 pb-1 flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-clipboard-question"></i> Diagnóstico Capilar
+            </a>
+            <a href="#pruebas" class="text-gray-500 hover:text-salvia-700 border-b-2 border-transparent hover:border-salvia-700 pb-1 flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-vial-circle-check"></i> Pruebas de Calidad
+            </a>
+            <a href="#costos" class="text-gray-500 hover:text-salvia-700 border-b-2 border-transparent hover:border-salvia-700 pb-1 flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-calculator"></i> Análisis de Costos
+            </a>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="max-w-7xl mx-auto px-6 py-12">
+
+        <!-- SECCIÓN 0: INTRODUCCIÓN Y OBJETIVOS ESCOLARES -->
+        <section id="introduccion" class="mb-16 scroll-mt-20">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-oro font-bold text-xs uppercase tracking-widest">Proyecto de Egreso CBTis 8</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-salvia-700 mt-2">Introducción y Planteamiento Escolar</h2>
+                <div class="h-1 w-20 bg-oro mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Introducción del Proyecto -->
+                <div class="bg-white p-6 rounded-3xl border border-salvia-100 shadow-sm custom-shadow md:col-span-2 space-y-4 text-sm text-gray-600">
+                    <h3 class="text-xl font-serif font-bold text-salvia-700 mb-2">Resumen Ejecutivo del Proyecto</h3>
+                    <p>
+                        Este proyecto escolar de último año de bachillerato tecnológico en el **CBTis 8** representa la consolidación de conocimientos técnicos en el campo de la formulación cosmética sustentable. La creación de la mascarilla capilar natural **VERALINA** surge tras identificar la dependencia del mercado de siliconas no biodegradables, las cuales ofrecen una suavidad momentánea pero obstruyen el tallo piloso (la parte visible del cabello).
+                    </p>
+                    <p>
+                        Por consiguiente, nuestra idea central se basa en la aplicación práctica de lípidos vegetales con alta sustantividad (capacidad de un ingrediente para quedarse pegado al cabello tras el enjuague) e ingredientes bioactivos locales como la sábila y la linaza, logrando un producto funcional, de alta biodegradabilidad y seguro bajo la visión de salud pública.
+                    </p>
+                    <div class="bg-salvia-50 p-4 rounded-2xl border-l-4 border-salvia-700 text-xs">
+                        <strong>Nuestra Visión Escolar (Equipo 8):</strong> Fomentar el uso de materias primas regionales y aplicar la metodología de ingeniería inversa para formular un tratamiento capilar superior a las marcas comerciales líderes, aplicando controles estrictos de laboratorio.
+                    </div>
+                </div>
+
+                <!-- Objetivos del Proyecto Escolar -->
+                <div class="bg-white p-6 rounded-3xl border border-salvia-100 shadow-sm custom-shadow space-y-4 text-sm">
+                    <h3 class="text-lg font-serif font-bold text-salvia-700 border-b border-gray-100 pb-2">Objetivos de Investigación</h3>
+                    <div class="space-y-3 text-xs text-gray-600">
+                        <div class="flex items-start gap-2">
+                            <span class="bg-salvia-100 text-salvia-800 font-bold p-1 rounded-lg text-[10px] shrink-0">OBJ</span>
+                            <span><strong>General:</strong> Elaborar una mascarilla capilar natural que restaure la hidratación y elasticidad de la fibra capilar, garantizando un producto estable y funcional.</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="bg-salvia-100 text-salvia-800 font-bold p-1 rounded-lg text-[10px] shrink-0">ESP-1</span>
+                            <span>Diseñar un sistema de emulsión estable regulando el pH al estado isoeléctrico (4.5).</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="bg-salvia-100 text-salvia-800 font-bold p-1 rounded-lg text-[10px] shrink-0">ESP-2</span>
+                            <span>Garantizar la inocuidad microbiana del lote cosmético según la norma oficial mexicana **NOM-089-SSA1-1994**.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1. CIENCIA Y PROBLEMÁTICA -->
+        <section id="problematica" class="mb-16 scroll-mt-20">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-oro font-bold text-xs uppercase tracking-widest">Defensa Científica</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-salvia-700 mt-2">La Ciencia del Cabello y Pérdida Proteica</h2>
+                <div class="h-1 w-20 bg-oro mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <!-- Tarjeta Científica: ¿Qué pasa con el cabello? -->
+                <div class="bg-white p-6 rounded-3xl border border-salvia-100 shadow-sm custom-shadow">
+                    <h3 class="text-xl font-serif font-bold text-salvia-700 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-triangle-exclamation text-oro"></i> El Daño Proteico y el Engaño de las Siliconas
+                    </h3>
+                    <div class="space-y-4 text-sm text-gray-600">
+                        <p>
+                            De acuerdo con las investigaciones de <span class="font-semibold text-salvia-700">Rele y Mohile (2003)</span>, el daño capilar severo está directamente relacionado con la pérdida masiva de proteínas estructurales (principalmente queratina). Esta pérdida debilita mecánicamente el cabello, facilitando su quiebre durante el peinado y el lavado.
+                        </p>
+                        <p>
+                            Adicionalmente, <span class="font-semibold text-salvia-700">Marsh et al. (2017)</span> señalan que la radiación UV del sol oxida las proteínas de la cutícula, erosionando la barrera lípida natural de la fibra.
+                        </p>
+                        <div class="bg-salvia-50 border-l-4 border-salvia-700 p-4 rounded-r-xl">
+                            <span class="font-bold text-salvia-800 block text-xs uppercase tracking-wide">El problema comercial (Build-Up)</span>
+                            <span class="text-xs text-gray-500">
+                                Las mascarillas del supermercado usan siliconas insolubles (dimeticona) que forman un plástico impermeable temporal. Con el tiempo, este residuo acumulado (efecto build-up) asfixia la fibra, impidiendo la hidratación real.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gráfico de Pérdida de Proteína Capilar -->
+                <div class="bg-white p-6 rounded-3xl border border-salvia-100 shadow-sm custom-shadow">
+                    <h3 class="text-lg font-serif font-bold text-salvia-700 mb-2 text-center">Pérdida de Queratina según la Exposición al Daño (%)</h3>
+                    <div class="relative h-64 w-full">
+                        <canvas id="chartProteinas"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. FORMULACIÓN Y PROCESOS DE EXTRACCIÓN -->
+        <section id="formula" class="mb-16 scroll-mt-20">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-oro font-bold text-xs uppercase tracking-widest">Ingeniería Cosmética</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-salvia-700 mt-2">Fórmula Máster y Procesos de Laboratorio</h2>
+                <div class="h-1 w-20 bg-oro mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Tabla de Formulación Máster -->
+            <div class="bg-white rounded-3xl border border-salvia-100 shadow-sm overflow-hidden custom-shadow mb-12">
+                <div class="p-6 bg-salvia-700 text-white flex justify-between items-center flex-wrap gap-4">
+                    <div>
+                        <h3 class="text-lg font-serif font-bold">Fórmula Máster Oficial - Lote de 520 gramos</h3>
+                        <p class="text-xs text-salvia-100 font-semibold">Sólidos Totales Ajustados al 33.5% para garantizar estabilidad de fase</p>
+                    </div>
+                    <span class="bg-oro text-salvia-800 text-xs font-bold px-3 py-1 rounded-full uppercase">Estabilizada</span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead>
+                            <tr class="bg-salvia-100/50 text-salvia-800 border-b border-salvia-200">
+                                <th class="p-4 font-bold">Ingrediente</th>
+                                <th class="p-4 font-bold">Denominación Científica / INCI</th>
+                                <th class="p-4 font-bold text-center">Cantidad</th>
+                                <th class="p-4 font-bold">Función Técnica</th>
+                                <th class="p-4 font-bold">Justificación Química</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-salvia-100">
+                            <tr>
+                                <td class="p-4 font-semibold text-salvia-800">Gel de Sábila</td>
+                                <td class="p-4 italic text-gray-500">Aloe barbadensis Miller</td>
+                                <td class="p-4 text-center font-mono">220 ml</td>
+                                <td class="p-4"><span class="bg-blue-50 text-blue-700 text-xs px-2.5 py-0.5 rounded-full">Fase Acuosa / Humectante</span></td>
+                                <td class="p-4 text-xs text-gray-600">Polisacáridos que retienen agua y regeneran la fibra capilar.</td>
+                            </tr>
+                            <tr class="bg-salvia-50/30">
+                                <td class="p-4 font-semibold text-salvia-800">Gel de Linaza</td>
+                                <td class="p-4 italic text-gray-500">Linum usitatissimum</td>
+                                <td class="p-4 text-center font-mono">220 ml</td>
+                                <td class="p-4"><span class="bg-emerald-50 text-emerald-700 text-xs px-2.5 py-0.5 rounded-full">Formador de película</span></td>
+                                <td class="p-4 text-xs text-gray-600">Aporta mucílagos que actúan como sellador anti-frizz natural.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-salvia-800">Fécula de Maíz</td>
+                                <td class="p-4 italic text-gray-500">Zea mays starch</td>
+                                <td class="p-4 text-center font-mono">60 g</td>
+                                <td class="p-4"><span class="bg-purple-50 text-purple-700 text-xs px-2.5 py-0.5 rounded-full">Espesante / Estabilizante</span></td>
+                                <td class="p-4 text-xs text-gray-600">Estructura la emulsión mediante gelatinización térmica a 70°C.</td>
+                            </tr>
+                            <tr class="bg-salvia-50/30">
+                                <td class="p-4 font-semibold text-salvia-800">Aceite de Coco</td>
+                                <td class="p-4 italic text-gray-500">Cocos nucifera oil</td>
+                                <td class="p-4 text-center font-mono">20 ml</td>
+                                <td class="p-4"><span class="bg-amber-50 text-amber-700 text-xs px-2.5 py-0.5 rounded-full">Fase Oleosa / Emoliente</span></td>
+                                <td class="p-4 text-xs text-gray-600">Triglicéridos que penetran profundamente hasta el córtex capilar.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-salvia-800">Glicerina USP</td>
+                                <td class="p-4 italic text-gray-500">Glycerin</td>
+                                <td class="p-4 text-center font-mono">10 ml</td>
+                                <td class="p-4"><span class="bg-pink-50 text-pink-700 text-xs px-2.5 py-0.5 rounded-full">Co-humectante</span></td>
+                                <td class="p-4 text-xs text-gray-600">Aumenta la flexibilidad y la retención interna de humedad.</td>
+                            </tr>
+                            <tr class="bg-salvia-50/30">
+                                <td class="p-4 font-semibold text-salvia-800">Ácido Cítrico</td>
+                                <td class="p-4 italic text-gray-500">Citric Acid</td>
+                                <td class="p-4 text-center font-mono">1 g</td>
+                                <td class="p-4"><span class="bg-red-50 text-red-700 text-xs px-2.5 py-0.5 rounded-full">Acidulante / Regulador pH</span></td>
+                                <td class="p-4 text-xs text-gray-600">Acidifica el medio a pH 4.5 para alinear y sellar las cutículas capilares.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-salvia-800">Metilparabeno</td>
+                                <td class="p-4 italic text-gray-500">Methylparaben</td>
+                                <td class="p-4 text-center font-mono">1 g</td>
+                                <td class="p-4"><span class="bg-indigo-50 text-indigo-700 text-xs px-2.5 py-0.5 rounded-full">Conservador antimicrobiano</span></td>
+                                <td class="p-4 text-xs text-gray-600">Previene la contaminación biológica al 0.2% (NOM-089-SSA1-1994).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Procesos de Extracción de Laboratorio -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Extracción Sábila -->
+                <div class="bg-white p-6 rounded-3xl border border-salvia-100 shadow-sm custom-shadow flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-salvia-700 uppercase tracking-widest"><i class="fa-solid fa-flask"></i> Procesamiento Químico</span>
+                        <h4 class="text-lg font-serif font-bold text-salvia-800 mt-1 mb-2">Purificación del Gel de Sábila</h4>
+                        <p class="text-xs text-gray-600">
+                            Para evitar efectos irritantes y alérgenos dérmicos, las pencas de *Aloe vera* se someten a un lavado inicial de lixiviación (inmersión en agua durante 24 horas) para eliminar la **aloína** (líquido amargo amarillo secretado por el látex de la planta). Una vez purificado, se extrae el parénquima (cristal limpio) y se licúa hasta homogeneizar.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Extracción Linaza -->
+                <div class="bg-white p-6 rounded-3xl border border-salvia-100 shadow-sm custom-shadow flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-salvia-700 uppercase tracking-widest"><i class="fa-solid fa-fire-burner"></i> Extracción de Polímeros</span>
+                        <h4 class="text-lg font-serif font-bold text-salvia-800 mt-1 mb-2">Extracción Térmica de Mucílagos</h4>
+                        <p class="text-xs text-gray-600">
+                            Las semillas de linaza (*Linum usitatissimum*) se someten a hidro-solubilización caliente. Se hierven en agua destilada hasta alcanzar consistencia viscosa (baba blanca). La filtración de la fibra suspendida se realiza estrictamente en caliente usando mallas finas para evitar que el mucílago se gelifique e impida la separación física de las semillas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEST DE DIAGNÓSTICO CAPILAR INTERACTIVO -->
+        <section id="diagnostico" class="mb-16 scroll-mt-20">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-oro font-bold text-xs uppercase tracking-widest">Herramienta del Stand de Defensa • Equipo 8</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-salvia-700 mt-2">Test de Diagnóstico Capilar Interactivo</h2>
+                <div class="h-1 w-20 bg-oro mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl border border-salvia-100 shadow-sm custom-shadow max-w-2xl mx-auto">
+                <div id="quiz-container">
+                    <!-- Pregunta 1 -->
+                    <div id="question-1" class="quiz-step">
+                        <span class="text-xs font-bold text-salvia-700 uppercase tracking-widest">Pregunta 1 de 3</span>
+                        <h3 class="text-lg font-serif font-bold text-salvia-800 mt-2 mb-4">¿Cómo se siente tu cabello al tacto poco después de lavarlo?</h3>
+                        <div class="space-y-3">
+                            <button onclick="nextQuestion(1, 1)" class="w-full text-left p-4 rounded-xl border border-gray-200 hover:border-salvia-700 hover:bg-salvia-50/50 transition-all text-sm font-medium">
+                                A) Suave, dócil y con brillo natural saludable.
+                            </button>
+                            <button onclick="nextQuestion(1, 2)" class="w-full text-left p-4 rounded-xl border border-gray-200 hover:border-salvia-700 hover:bg-salvia-50/50 transition-all text-sm font-medium">
+                                B) Un poco áspero en las puntas, con frizz manejable.
+                            </button>
+                            <button onclick="nextQuestion(1, 3)" class="w-full text-left p-4 rounded-xl border border-gray-200 hover:border-salvia-700 hover:bg-salvia-50/50 transition-all text-sm font-medium">
+                                C) Súper seco, pajizo y se enreda con mucha facilidad.
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Pregunta 2 -->
+                    <div id="question-2" class="quiz-step hidden">
+                        <span class="text-xs font-bold text-salvia-700 uppercase tracking-widest">Pregunta 2 de 3</span>
+                        <h3 class="text-lg font-serif font-bold text-salvia-800 mt-2 mb-4">¿Tu cabello ha pasado por decoloraciones, tintes o planchado de calor constante?</h3>
+                        <div class="space-y-3">
+                            <button onclick="nextQuestion(2, 1)" class="w-full text-left p-4 rounded-xl border border-gray-200 hover:border-salvia-700 hover:bg-salvia-50/50 transition-all text-sm font-medium">
+                                A) No, mi cabello es completamente natural.
+                            </button>
+                            <button onclick="nextQuestion(2, 2)" class="w-full text-left p-4 rounded-xl border border-gray-200 hover:border-salvia-700 hover:bg-salvia-50/50 transition-all text-sm font-medium">
+                                B) Sí, tengo tintes sencillos o me plancho el cabello ocasionalmente.
+                            </button>
+                            <button onclick="nextQuestion(2, 3)" class="w-full text-left p-4 rounded-xl border border-gray-200 hover:border-salvia-700 hover:bg-salvia-50/50 transition-all text-sm font-medium">
+                                C) Sí, tengo decoloración extrema (balayage, platinados) o me lo plancho a diario.
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Pregunta 3 -->
+                    <div id="question-3" class="quiz-step hidden">
+                        <span class="text-xs font-bold text-salvia-700 uppercase tracking-widest">Pregunta 3 de 3</span>
+                        <h3 class="text-lg font-serif font-bold text-salvia-800 mt-2 mb-4">Cuando estiras un cabello húmedo, ¿este regresa a su forma o se rompe de inmediato?</h3>
+                        <div class="space-y-3">
+                            <button onclick="showQuizResult(1)" class="w-full text-left p-4 rounded-xl border border-gray-200 hover:border-salvia-700 hover:bg-salvia-50/50 transition-all text-sm font-medium">
+                                A) Se estira un poco y regresa sin problemas (buena elasticidad).
+                            </button>
+                            <button onclick="showQuizResult(2)" class="w-full text-left p-4 rounded-xl border border-gray-200 hover:border-salvia-700 hover:bg-salvia-50/50 transition-all text-sm font-medium">
+                                B) Se siente blando o se estira de más antes de perder su fuerza.
+                            </button>
+                            <button onclick="showQuizResult(3)" class="w-full text-left p-4 rounded-xl border border-gray-200 hover:border-salvia-700 hover:bg-salvia-50/50 transition-all text-sm font-medium">
+                                C) No tiene elasticidad y se quiebra (troza) inmediatamente al estirarlo.
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Resultados del Test -->
+                    <div id="quiz-result" class="quiz-step hidden text-center space-y-4">
+                        <div class="w-16 h-16 bg-salvia-100 text-salvia-700 rounded-full flex items-center justify-center mx-auto text-2xl">
+                            <i class="fa-solid fa-clipboard-check"></i>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold text-salvia-800">Resultado de Diagnóstico</h3>
+                        <p id="quiz-result-text" class="text-sm text-gray-600 px-4"></p>
+                        <div class="bg-salvia-50 p-4 rounded-2xl border border-salvia-100 text-xs text-left max-w-md mx-auto space-y-2">
+                            <span class="font-bold text-salvia-800 block uppercase tracking-wide">Plan de Uso Recomendado:</span>
+                            <span id="quiz-plan-text"></span>
+                        </div>
+                        <button onclick="resetQuiz()" class="text-xs text-oro font-semibold underline hover:text-salvia-700">
+                            Volver a realizar el test
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PRUEBAS DE LABORATORIO Y CALIDAD -->
+        <section id="pruebas" class="mb-16 scroll-mt-20">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-oro font-bold text-xs uppercase tracking-widest">Validación Científica</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-salvia-700 mt-2">Pruebas Físicas, Químicas y Microbiológicas</h2>
+                <div class="h-1 w-20 bg-oro mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Tabla de Resultados de Laboratorio -->
+            <div class="bg-white rounded-3xl border border-salvia-100 shadow-sm overflow-hidden custom-shadow mb-8">
+                <div class="p-6 bg-salvia-800 text-white flex justify-between items-center flex-wrap gap-4">
+                    <div>
+                        <h3 class="text-lg font-serif font-bold">Bitácora de Control de Calidad y Registro Analítico</h3>
+                        <p class="text-xs text-salvia-100">Cumplimiento formal con las Normas Oficiales Mexicanas (NOM)</p>
+                    </div>
+                    <i class="fa-solid fa-clipboard-check text-oro text-2xl"></i>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead>
+                            <tr class="bg-salvia-100/50 text-salvia-800 border-b border-salvia-200">
+                                <th class="p-4 font-bold">Parámetro Evaluado</th>
+                                <th class="p-4 font-bold">Norma de Referencia</th>
+                                <th class="p-4 font-bold">Límite Permitido / Meta</th>
+                                <th class="p-4 font-bold">Resultado Veralina</th>
+                                <th class="p-4 font-bold">Estatus</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-salvia-100">
+                            <tr>
+                                <td class="p-4 font-semibold text-salvia-800">Potencial de Hidrógeno (pH)</td>
+                                <td class="p-4 italic text-gray-500">NOM-012-SSA1-1993</td>
+                                <td class="p-4 font-semibold">3.5 - 5.5 (Acidulado)</td>
+                                <td class="p-4 font-mono text-salvia-700 font-bold">4.50</td>
+                                <td class="p-4"><span class="bg-emerald-100 text-emerald-800 text-xs px-2.5 py-0.5 rounded-full font-bold">CUMPLE</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-salvia-800">Bacterias Mesofílicas Aerobias</td>
+                                <td class="p-4 italic text-gray-500">NOM-089-SSA1-1994 / NOM-092-SSA1-1994</td>
+                                <td class="p-4 font-semibold">&lt; 100 UFC/g</td>
+                                <td class="p-4 font-mono text-salvia-700 font-bold">&lt; 10 UFC/g</td>
+                                <td class="p-4"><span class="bg-emerald-100 text-emerald-800 text-xs px-2.5 py-0.5 rounded-full font-bold">CUMPLE</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-salvia-800">Recuento de Mohos y Levaduras</td>
+                                <td class="p-4 italic text-gray-500">NOM-111-SSA1-1994</td>
+                                <td class="p-4 font-semibold">&lt; 100 UFC/g</td>
+                                <td class="p-4 font-mono text-salvia-700 font-bold">&lt; 10 UFC/g</td>
+                                <td class="p-4"><span class="bg-emerald-100 text-emerald-800 text-xs px-2.5 py-0.5 rounded-full font-bold">CUMPLE</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-salvia-800">Extensibilidad (0.5g de muestra)</td>
+                                <td class="p-4 italic text-gray-500">Estándar de esparcimiento</td>
+                                <td class="p-4 font-semibold">4.0 - 6.0 cm</td>
+                                <td class="p-4 font-mono text-salvia-700 font-bold">5.50 cm</td>
+                                <td class="p-4"><span class="bg-emerald-100 text-emerald-800 text-xs px-2.5 py-0.5 rounded-full font-bold">CUMPLE</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Comparación de Competencia -->
+            <div class="grid md:grid-cols-2 gap-8 items-stretch">
+                <!-- Gráfico Multicriterio -->
+                <div class="bg-white p-6 rounded-3xl border border-salvia-100 shadow-sm custom-shadow">
+                    <h3 class="text-lg font-serif font-bold text-salvia-700 mb-2 text-center font-serif">VERALINA vs Marcas Líderes</h3>
+                    <p class="text-xs text-gray-500 text-center mb-4">Escala de valor del 1 al 10 (Donde 10 es el máximo desempeño teórico).</p>
+                    <div class="relative h-64 w-full">
+                        <canvas id="chartComparacion"></canvas>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Comparativa Directa -->
+                <div class="bg-white p-6 rounded-3xl border border-salvia-100 shadow-sm custom-shadow flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-xl font-serif font-bold text-salvia-700 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-scale-balanced text-oro"></i> Comparación Competitiva Comercial
+                        </h4>
+                        <div class="space-y-3 text-xs text-gray-600">
+                            <div class="border-b border-gray-100 pb-2">
+                                <strong class="text-salvia-800 block">Nuestra Crema (VERALINA) - $120.00 MXN / 500g</strong>
+                                <span>Geles botánicos vivos (Sábila/Linaza), aceite de coco real, pH ácido estabilizado (4.5), 100% biodegradable sin siliconas.</span>
+                            </div>
+                            <div class="border-b border-gray-100 pb-2">
+                                <strong class="text-gray-500 block">Garnier Hair Food (Sábila) - $110.00 MXN / 350g</strong>
+                                <span>Extractos industriales diluidos y procesados, alta proporción de tensioactivos sintéticos de baja biodegradabilidad.</span>
+                            </div>
+                            <div>
+                                <strong class="text-gray-500 block">Pantene Restauración - $130.00 MXN / 300g</strong>
+                                <span>Ingredientes derivados del petróleo, parafinas pesadas y alta concentración de siliconas que asfixian y acumulan residuos plásticos.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ESTRUCTURA DE COSTOS Y CALCULADORA INTERACTIVA -->
+        <section id="costos" class="mb-16 scroll-mt-20">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-oro font-bold text-xs uppercase tracking-widest">Viabilidad Financiera</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-salvia-700 mt-2">Simulador de Costos de Producción Escolar</h2>
+                <div class="h-1 w-20 bg-oro mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-600 mt-4 text-sm md:text-base text-center">
+                    Matriz de costos estructurada y adaptada del formato analítico de la industria para el lote de la Mascarilla VERALINA.
+                </p>
+            </div>
+
+            <!-- Interfaz de la Calculadora de Costos -->
+            <div class="grid md:grid-cols-3 gap-8 items-start">
+                <!-- Panel de Parámetros -->
+                <div class="bg-white p-6 rounded-3xl border border-salvia-100 shadow-sm custom-shadow md:col-span-1 space-y-6">
+                    <h3 class="text-lg font-serif font-bold text-salvia-700 border-b border-gray-100 pb-3 flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-oro"></i> Simulación de Lotes
+                    </h3>
+                    
+                    <div>
+                        <label for="inputLotes" class="block text-xs font-bold text-gray-500 uppercase tracking-wide mb-2">Cantidad de Lotes (520 g)</label>
+                        <input type="number" id="inputLotes" value="10" min="1" max="1000" class="w-full bg-salvia-50 border border-salvia-200 rounded-xl px-4 py-2 font-mono font-bold text-salvia-800 text-center focus:outline-none focus:ring-2 focus:ring-salvia-700">
+                        <p class="text-[10px] text-gray-400 mt-1">Cada lote genera un tarro terminado de 500g (neto).</p>
+                    </div>
+
+                    <div>
+                        <label for="inputPrecioVenta" class="block text-xs font-bold text-gray-500 uppercase tracking-wide mb-2">Precio de Venta Sugerido ($)</label>
+                        <div class="relative">
+                            <span class="absolute left-4 top-2 py-0.5 text-gray-400 font-bold">$</span>
+                            <input type="number" id="inputPrecioVenta" value="120" min="50" max="300" class="w-full bg-salvia-50 border border-salvia-200 rounded-xl pl-8 pr-4 py-2 font-mono font-bold text-salvia-800 text-center focus:outline-none focus:ring-2 focus:ring-salvia-700">
+                        </div>
+                    </div>
+
+                    <button onclick="calcularFinanzas()" class="w-full bg-salvia-700 text-oro font-bold text-sm py-3 rounded-xl hover:bg-salvia-800 transition-colors shadow-md uppercase tracking-wider flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-calculator"></i> Recalcular Costos
+                    </button>
+                </div>
+
+                <!-- Desglose de Gastos -->
+                <div class="bg-white p-6 rounded-3xl border border-salvia-100 shadow-sm custom-shadow md:col-span-2 space-y-6">
+                    <h3 class="text-lg font-serif font-bold text-salvia-700 border-b border-gray-100 pb-3 flex items-center gap-2">
+                        <i class="fa-solid fa-list-check text-oro"></i> Estructura Financiera Consolidada
+                    </h3>
+
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="bg-salvia-50 p-4 rounded-2xl border border-salvia-100">
+                            <span class="text-[10px] text-gray-400 uppercase font-bold block">Inversión Total</span>
+                            <span id="txtCostoTotal" class="text-xl font-bold text-salvia-700 font-mono">$600.00</span>
+                        </div>
+                        <div class="bg-salvia-50 p-4 rounded-2xl border-border-salvia-100">
+                            <span class="text-[10px] text-gray-400 uppercase font-bold block">Venta Bruta</span>
+                            <span id="txtIngresoTotal" class="text-xl font-bold text-salvia-700 font-mono">$1,200.00</span>
+                        </div>
+                        <div class="bg-oro/10 p-4 rounded-2xl border border-oro/20 col-span-2 md:col-span-1">
+                            <span class="text-[10px] text-oro uppercase font-bold block">Utilidad</span>
+                            <span id="txtUtilidadTotal" class="text-xl font-bold text-salvia-800 font-mono">$600.00</span>
+                        </div>
+                    </div>
+
+                    <!-- Tabla de costos unitarios -->
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-xs">
+                            <thead>
+                                <tr class="bg-salvia-100/30 border-b border-salvia-100">
+                                    <th class="p-3 font-bold text-salvia-800">Concepto</th>
+                                    <th class="p-3 font-bold text-salvia-800">Elementos Incluidos</th>
+                                    <th class="p-3 font-bold text-salvia-800 text-right">Unitario ($)</th>
+                                    <th class="p-3 font-bold text-salvia-800 text-right">Costo Total Escala ($)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-salvia-50">
+                                <tr>
+                                    <td class="p-3 font-medium text-gray-700">Materia Prima Directa (MPD)</td>
+                                    <td class="p-3 text-gray-500">Insumos (Sábila, Linaza, Fécula, Aceite, Envase PET Ámbar, Etiqueta NOM-141)</td>
+                                    <td class="p-3 text-right font-mono">$40.00</td>
+                                    <td id="rowCost1" class="p-3 text-right font-mono text-salvia-700 font-semibold">$400.00</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium text-gray-700">Mano de Obra Directa (MOD)</td>
+                                    <td class="p-3 text-gray-500">Alumnos Técnicos de Formulación + Empacador de muestras del CBTis 8</td>
+                                    <td class="p-3 text-right font-mono">$15.00</td>
+                                    <td id="rowCost2" class="p-3 text-right font-mono text-salvia-700 font-semibold">$150.00</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium text-gray-700">Gastos Indirectos & Depreciación</td>
+                                    <td class="p-3 text-gray-500">Servicios de laboratorio, desgaste analítico de parrilla/báscula y ajuste de mermas</td>
+                                    <td class="p-3 text-right font-mono">$5.00</td>
+                                    <td id="rowCost3" class="p-3 text-right font-mono text-salvia-700 font-semibold">$50.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-salvia-800 text-white border-t border-salvia-700 py-12">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+            <div class="space-y-4">
+                <span class="text-oro font-serif text-2xl font-bold tracking-widest block">VERALINA</span>
+                <p class="text-xs text-salvia-100/70">
+                    Proyecto de innovación y desarrollo de tecnología cosmética capilar sustentable. Pachuca, Hidalgo, 2026.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold uppercase text-oro tracking-widest mb-4">Normas Oficiales Aplicadas</h4>
+                <ul class="space-y-2 text-xs text-salvia-100/70">
+                    <li>• NOM-089-SSA1-1994 (Mesofílicos Aerobios)</li>
+                    <li>• NOM-111-SSA1-1994 (Mohos y Levaduras)</li>
+                    <li>• NOM-141-SSA1/SCFI-2012 (Etiquetado Comercial)</li>
+                    <li>• NOM-012-SSA1-1993 (Seguridad Cutánea)</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold uppercase text-oro tracking-widest mb-4">Desarrolladores del Proyecto • CBTis 8</h4>
+                <p class="text-xs text-salvia-100/70 font-bold tracking-wide">
+                    Daniela • Marlem • Caterine • Shadai • Edwin (Equipo 8).
+                </p>
+                <div class="mt-4 pt-4 border-t border-salvia-700 text-[10px] text-salvia-200/50">
+                    © 2026 Veralina • CBTis 8. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts de Gráficos e Interactividad -->
+    <script>
+        // LÓGICA DEL TEST DE DIAGNÓSTICO CAPILAR
+        let currentStep = 1;
+        let score = 0;
+
+        function nextQuestion(step, answerValue) {
+            score += answerValue;
+            document.getElementById(`question-${step}`).classList.add('hidden');
+            currentStep = step + 1;
+            document.getElementById(`question-${currentStep}`).classList.remove('hidden');
+        }
+
+        function showQuizResult(finalAnswerValue) {
+            score += finalAnswerValue;
+            document.getElementById('question-3').classList.add('hidden');
+            document.getElementById('quiz-result').classList.remove('hidden');
+
+            let resultText = "";
+            let planText = "";
+
+            if (score <= 4) {
+                resultText = "Tu cabello se encuentra en un estado Saludable. Tienes una porosidad baja o normal, y los puentes estructurales están intactos.";
+                planText = "Aplica VERALINA 1 vez por semana durante 10 minutos para mantener la hidratación natural y proteger tu cabello de agresores ambientales.";
+            } else if (score <= 7) {
+                resultText = "Tu cabello presenta un Daño Moderado. Se observa resequedad en las puntas, frizz leve y pérdida de elasticidad debido al uso ocasional de calor.";
+                planText = "Aplica VERALINA de 2 a 3 veces por semana de medios a puntas, dejándola actuar durante 15 minutos. Enjuaga con agua fría.";
+            } else {
+                resultText = "Tu cabello presenta un Daño Crónico por Procesos Químicos. La porosidad es extremadamente alta, la cutícula está rota y los puentes de disulfuro están debilitados.";
+                planText = "Tratamiento intensivo: Aplica VERALINA como mascarilla profunda 3 veces por semana, dejándola actuar durante 20 minutos con una gorra térmica. Enjuaga con agua fría para sellar la cutícula.";
+            }
+
+            document.getElementById('quiz-result-text').innerText = resultText;
+            document.getElementById('quiz-plan-text').innerText = planText;
+        }
+
+        function resetQuiz() {
+            score = 0;
+            currentStep = 1;
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('question-1').classList.remove('hidden');
+        }
+
+        // CONFIGURACIÓN DE GRÁFICO 1: Pérdida de Proteína Capilar
+        const ctxProteinas = document.getElementById('chartProteinas').getContext('2d');
+        const chartProteinas = new Chart(ctxProteinas, {
+            type: 'bar',
+            data: {
+                labels: ['Cabello Sano', 'Daño Solar (UV)', 'Plancha / Secadora', 'Decoloración Química', 'VERALINA (Protección)'],
+                datasets: [{
+                    label: '% Pérdida de Queratina',
+                    data: [2, 18, 28, 45, 6],
+                    backgroundColor: [
+                        'rgba(30, 77, 58, 0.2)', // Verde salvia suave
+                        'rgba(197, 160, 89, 0.6)', // Oro
+                        'rgba(197, 160, 89, 0.8)', // Oro fuerte
+                        'rgba(239, 68, 68, 0.7)',  // Rojo daño
+                        'rgba(30, 77, 58, 0.85)'   // Verde salvia fuerte
+                    ],
+                    borderColor: [
+                        '#1e4d3a',
+                        '#c5a059',
+                        '#c5a059',
+                        '#ef4444',
+                        '#1e4d3a'
+                    ],
+                    borderWidth: 1.5,
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 50,
+                        ticks: {
+                            callback: function(value) { return value + "%"; }
+                        }
+                    }
+                }
+            }
+        });
+
+        // CONFIGURACIÓN DE GRÁFICO 2: Comparación Multicriterio
+        const ctxComparacion = document.getElementById('chartComparacion').getContext('2d');
+        const chartComparacion = new Chart(ctxComparacion, {
+            type: 'radar',
+            data: {
+                labels: ['Biodegradabilidad', 'Nutrición Profunda', 'Ligereza (No Build-up)', 'Regulación de pH', 'Sustentabilidad Local'],
+                datasets: [
+                    {
+                        label: 'VERALINA',
+                        data: [10, 9, 9, 10, 10],
+                        backgroundColor: 'rgba(30, 77, 58, 0.2)',
+                        borderColor: '#1e4d3a',
+                        pointBackgroundColor: '#1e4d3a',
+                        borderWidth: 2
+                    },
+                    {
+                        label: 'Garnier Hair Food',
+                        data: [9, 7, 7, 8, 4],
+                        backgroundColor: 'rgba(197, 160, 89, 0.1)',
+                        borderColor: '#c5a059',
+                        pointBackgroundColor: '#c5a059',
+                        borderWidth: 2
+                    },
+                    {
+                        label: 'Pantene Restauración',
+                        data: [3, 6, 3, 6, 2],
+                        backgroundColor: 'rgba(239, 68, 68, 0.05)',
+                        borderColor: '#ef4444',
+                        pointBackgroundColor: '#ef4444',
+                        borderWidth: 2
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: { display: true },
+                        suggestedMin: 0,
+                        suggestedMax: 10
+                    }
+                }
+            }
+        });
+
+        // LOGICA DE CALCULADORA DE COSTOS
+        function calcularFinanzas() {
+            const lotes = parseFloat(document.getElementById('inputLotes').value) || 1;
+            const precioVenta = parseFloat(document.getElementById('inputPrecioVenta').value) || 120;
+            
+            // Costos base unitarios ajustados a la planeación técnica de $60.00 MXN de tu equipo 8
+            const costoMPD = 40.00;
+            const costoMOD = 15.00;
+            const costoGIF = 5.00;
+            
+            const costoUnitario = costoMPD + costoMOD + costoGIF; // $60.00
+            
+            // Totales multiplicados por los lotes simulados
+            const inversionTotal = costoUnitario * lotes;
+            const ingresosTotales = precioVenta * lotes;
+            const utilidadBruta = ingresosTotales - inversionTotal;
+            const margenUtilidad = (utilidadBruta / ingresosTotales) * 100;
+            const roi = ingresosTotales / inversionTotal;
+
+            // Actualizar interfaz
+            document.getElementById('txtCostoTotal').innerText = "$" + inversionTotal.toLocaleString('es-MX', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            document.getElementById('txtIngresoTotal').innerText = "$" + ingresosTotales.toLocaleString('es-MX', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            document.getElementById('txtUtilidadTotal').innerText = "$" + utilidadBruta.toLocaleString('es-MX', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            
+            // Actualizar filas de costos totales de la escala
+            document.getElementById('rowCost1').innerText = "$" + (costoMPD * lotes).toLocaleString('es-MX', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            document.getElementById('rowCost2').innerText = "$" + (costoMOD * lotes).toLocaleString('es-MX', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            document.getElementById('rowCost3').innerText = "$" + (costoGIF * lotes).toLocaleString('es-MX', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+
+            // Actualizar indicadores
+            document.getElementById('lblMargen').innerText = margenUtilidad.toFixed(2) + "%";
+            document.getElementById('lblROI').innerText = roi.toFixed(2) + "x";
+        }
+
+        // Ejecutar cálculo por primera vez al cargar
+        window.onload = function() {
+            calcularFinanzas();
+        };
+    </script>
+</body>
+</html>
